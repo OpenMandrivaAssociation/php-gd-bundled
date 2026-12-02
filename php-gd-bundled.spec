@@ -1,9 +1,9 @@
 Summary:	GD extension module for PHP
 Name:		php-gd-bundled
 Version:	5.4.4
-Release:	3
+Release:	4
 Group:		Development/PHP
-URL:		https://www.php.net
+URL:		https://www.php.net/
 License:	PHP License
 BuildRequires:	autoconf
 BuildRequires:	automake
